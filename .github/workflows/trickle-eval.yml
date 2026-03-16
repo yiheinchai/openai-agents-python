@@ -23,7 +23,7 @@ jobs:
         run: pip install -e .
 
       - name: Run agent eval
-        uses: yiheinchai/trickle@v1.0.0
+        uses: yiheinchai/trickle@v1.0.2
         with:
           command: "python examples/basic/hello_world.py"
           fail-under: 0
